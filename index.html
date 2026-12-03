@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy Birthday Uma!</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:22px;background:radial-gradient(circle at 15% 10%,#68415f,#24172f 48%,#100d1a);color:#fff8f4;font-family:Georgia,serif}
+main{width:min(100%,520px);text-align:center}
+.tag{font:11px Arial;letter-spacing:.25em;text-transform:uppercase;color:#ffd1a8}
+h1{font-size:clamp(42px,11vw,66px);font-weight:normal}
+h1 span{color:#ffd1a8;font-style:italic}
+.intro{font:14px/1.7 Arial,sans-serif;color:#f0dce9}
+.card{padding:28px 22px;border:1px solid #ffffff38;border-radius:26px;background:#ffffff10}
+.icon{font-size:38px}
+.date{font:12px Arial;letter-spacing:.16em;color:#ffd1a8;margin:12px}
+h2{font-size:30px;font-weight:normal}
+button{border:0;border-radius:999px;padding:15px 24px;background:linear-gradient(110deg,#ffd1a8,#f5a9c7);color:#2b1830;font-weight:bold}
+#note{display:none;margin-top:24px}
+#note p{font:15px/1.85 Arial,sans-serif;color:#f8eaf1}
+.sign{font-style:italic;color:#ffd1a8;font-size:22px}
+</style>
+</head>
+<body>
+<main>
+<div class="tag">A little surprise for my sister</div>
+<h1>Happy Birthday,<br><span>Uma! 🎀</span></h1>
+<p class="intro">A special day for a very special sister. Here's a little birthday surprise made just for you.</p>
+<section class="card">
+<div class="icon">🎂💗</div>
+<div class="date">11 DECEMBER</div>
+<h2>Ready for your surprise?</h2>
+<p class="intro">Tap below to open a little message from your sibling.</p>
+<button id="open" onclick="document.getElementById('note').style.display='block';this.disabled=true;this.textContent='Surprise opened 💗'">Open your birthday surprise ✨</button>
+<div id="note">
+<p>Dear Uma,</p>
+<p>Happy Birthday to the best sister! Thank you for being part of so many memories, laughs, and little moments that make life special.</p>
+<p>May this year bring you loads of happiness, success, good health, and everything you've been wishing for. Keep smiling, keep shining, and always be your wonderful self.</p>
+<p>No matter how much we tease each other, you'll always have a special place in my heart. 💖</p>
+<div class="sign">With love, your sibling ♡</div>
+</div>
+</section>
+<p class="intro">Made with love · Your birthday, your moment ✨</p>
+</main>
+</body>
+</html>
