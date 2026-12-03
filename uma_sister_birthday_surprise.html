@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#21142b">
+<title>Happy Birthday Uma!</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:22px;background:radial-gradient(circle at 15% 10%,#68415f,#24172f 48%,#100d1a);color:#fff8f4;font-family:Georgia,serif;overflow-x:hidden}
+main{width:min(100%,520px);text-align:center;position:relative}.tag{font:11px Arial,sans-serif;letter-spacing:.25em;text-transform:uppercase;color:#ffd1a8}
+h1{font-size:clamp(42px,11vw,66px);font-weight:normal;margin:18px 0 8px}h1 span{color:#ffd1a8;font-style:italic}
+.intro{font:14px/1.7 Arial,sans-serif;color:#f0dce9;max-width:390px;margin:0 auto 25px}
+.card{padding:28px 22px;border:1px solid #ffffff38;border-radius:26px;background:#ffffff10;box-shadow:0 20px 70px #0006}
+.icon{font-size:38px}.date{font:12px Arial,sans-serif;letter-spacing:.16em;color:#ffd1a8;margin:12px 0}
+h2{font-size:30px;font-weight:normal;margin:8px 0 18px}
+button{border:0;border-radius:999px;padding:15px 24px;background:linear-gradient(110deg,#ffd1a8,#f5a9c7);color:#2b1830;font:bold 14px Arial,sans-serif;cursor:pointer}
+#note{display:none;margin-top:24px;animation:rise .7s ease both}#note p{font:15px/1.85 Arial,sans-serif;color:#f8eaf1}
+.sign{font-style:italic;color:#ffd1a8;font-size:22px;margin-top:18px}
+footer{font:11px Arial,sans-serif;color:#cbb7cc;margin-top:20px}
+.spark{position:fixed;top:-20px;color:#ffd1a8;pointer-events:none;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg);opacity:.1}}@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<main>
+<div class="tag">A little surprise for my sister</div>
+<h1>Happy Birthday,<br><span>Uma!</span> 🎀</h1>
+<p class="intro">A special day for a very special sister. Here's a little birthday surprise made just for you.</p>
+<section class="card">
+<div class="icon">🎂💗</div>
+<div class="date">11 DECEMBER</div>
+<h2>Ready for your surprise?</h2>
+<p class="intro">Tap below to open a little message from your sibling.</p>
+<button id="open">Open your birthday surprise ✨</button>
+<div id="note" aria-live="polite">
+<p>Dear Uma,</p>
+<p>Happy Birthday to the best sister! Thank you for being part of so many memories, laughs, and little moments that make life special.</p>
+<p>May this year bring you loads of happiness, success, good health, and everything you've been wishing for. Keep smiling, keep shining, and always be your wonderful self.</p>
+<p>No matter how much we tease each other, you'll always have a special place in my heart. 💖</p>
+<div class="sign">With love, your sibling ♡</div>
+</div>
+</section>
+<footer>Made with love · Your birthday, your moment ✨</footer>
+</main>
+<script>
+document.getElementById('open').addEventListener('click',function(){
+ document.getElementById('note').style.display='block';
+ this.textContent='Surprise opened 💗';this.disabled=true;
+});
+for(let i=0;i<20;i++){const s=document.createElement('span');s.className='spark';s.textContent=['✦','♡','✧'][i%3];s.style.left=Math.random()*100+'vw';s.style.animationDuration=7+Math.random()*9+'s';s.style.animationDelay=-Math.random()*12+'s';s.style.fontSize=10+Math.random()*14+'px';document.body.appendChild(s);}
+</script>
+</body></html>
